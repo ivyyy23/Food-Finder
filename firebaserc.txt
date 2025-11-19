@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "Food Scoper": "studio-9437997136-38ea1"
+  },
+  "targets": {},
+  "etags": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free food is available at Corec.",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1762885820794",
+    "timestamp": "2025-11-11T18:30:20.794Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free candy at Chaney Hale.",
+    "locationName": "Chaney-Hale Hall of Science, 460 N University St, West Lafayette, IN 47907, USA",
+    "location": {
+      "lat": 40.4286339,
+      "lng": -86.9152929
+    },
+    "id": "evt1761794128889",
+    "timestamp": "2025-10-30T03:15:28.889Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free food is available.",
+    "locationName": "Mechanical Engineering Bldg, Purdue Mall, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282695,
+      "lng": -86.9128779
+    },
+    "id": "evt1761794068365",
+    "timestamp": "2025-10-30T03:14:28.365Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free food available.",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1761793849376",
+    "timestamp": "2025-10-30T03:10:49.376Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free food available",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1761673341314",
+    "timestamp": "2025-10-28T17:42:21.314Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Enjoy some free food!",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1758496377905",
+    "timestamp": "2025-09-21T23:12:57.905Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "pizza",
+    "message": "Free pizza at Corec!",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1758479665091",
+    "timestamp": "2025-09-21T18:34:25.091Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free apples available now!",
+    "locationName": "107 MacArthur Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4248226,
+      "lng": -86.92660289999999
+    },
+    "id": "evt1758479591904",
+    "timestamp": "2025-09-21T18:33:11.904Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Enjoy free food!",
+    "locationName": "Young (Ernest C.) Hall, 155 S Grant St, West Lafayette, IN 47907, USA",
+    "location": {
+      "lat": 40.4228144,
+      "lng": -86.9106722
+    },
+    "id": "evt1758478433136",
+    "timestamp": "2025-09-21T18:13:53.136Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Enjoy free food!",
+    "locationName": "1198 3rd Street, West Lafayette, IN 47907, USA",
+    "location": {
+      "lat": 40.4276021,
+      "lng": -86.9212081
+    },
+    "id": "evt1758474816450",
+    "timestamp": "2025-09-21T17:13:36.450Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free snacks are available!",
+    "locationName": "Young (Ernest C.) Hall, 155 S Grant St, West Lafayette, IN 47907, USA",
+    "location": {
+      "lat": 40.4228144,
+      "lng": -86.9106722
+    },
+    "id": "evt1758468877108",
+    "timestamp": "2025-09-21T15:34:37.108Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Enjoy free food!",
+    "locationName": "1198 3rd Street, West Lafayette, IN 47907, USA",
+    "location": {
+      "lat": 40.4276021,
+      "lng": -86.9212081
+    },
+    "id": "evt1758468755863",
+    "timestamp": "2025-09-21T15:32:35.863Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Free food available!",
+    "locationName": "355 N Martin Jischke Dr, West Lafayette, IN 47906, USA",
+    "location": {
+      "lat": 40.4282417,
+      "lng": -86.9223556
+    },
+    "id": "evt1758468640132",
+    "timestamp": "2025-09-21T15:30:40.132Z"
+  },
+  {
+    "isFoodEvent": true,
+    "foodType": "general",
+    "message": "Enjoy complimentary food!",
+    "locationName": "West Lafayette, IN, USA",
+    "location": {
+      "lat": 40.4258686,
+      "lng": -86.90806549999999
+    },
+    "id": "evt1758468441890",
+    "timestamp": "2025-09-21T15:27:21.890Z"
+  }
+]
